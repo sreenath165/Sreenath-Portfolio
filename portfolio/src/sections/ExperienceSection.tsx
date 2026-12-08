@@ -72,6 +72,7 @@ export function ExperienceSection() {
                   <div>
                     <h3 className="text-lg font-semibold">{job.title}</h3>
                     <p className="font-medium text-foreground/80">{job.company}</p>
+                    {job.client && <p className="mt-0.5 text-sm text-muted-foreground">For: {job.client}</p>}
                   </div>
                   <div className="text-sm text-muted-foreground sm:text-right">
                     <p className="font-medium text-foreground">{job.period}</p>
@@ -91,7 +92,7 @@ export function ExperienceSection() {
                     </li>
                   ))}
                 </ul>
-                <TechChips items={job.technologies} max={6} className="mt-5" />
+                <TechChips items={job.technologies} max={8} className="mt-5" />
                 <RoleProjects job={job} />
               </article>
             </FadeIn>

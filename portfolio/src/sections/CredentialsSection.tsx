@@ -1,11 +1,11 @@
 import { useState } from 'react';
-import { BadgeCheck, ExternalLink, GraduationCap, Image as ImageIcon } from 'lucide-react';
+import { BadgeCheck, BookOpen, ExternalLink, GraduationCap, Image as ImageIcon } from 'lucide-react';
 import { FaAws, FaMicrosoft } from 'react-icons/fa';
 import { SiCoursera } from 'react-icons/si';
 import { Section } from '@/components/common/Section';
 import { FadeIn } from '@/components/common/FadeIn';
 import { MediaModal } from '@/components/ui/media-modal';
-import { certifications, education, isPlaceholderLink, type Certification } from '@/data/profile';
+import { certifications, education, publications, isPlaceholderLink, type Certification } from '@/data/profile';
 
 const issuerIcon = {
   'Amazon Web Services': FaAws,
@@ -37,7 +37,7 @@ export function CredentialsSection() {
   const school = education.filter(e => !e.primary);
 
   return (
-    <Section id="credentials" eyebrow="Credentials" title="Certifications & education" muted>
+    <Section id="credentials" eyebrow="Credentials" title="Certifications, publications & education" muted>
       <div className="grid gap-6 lg:grid-cols-[1.4fr_1fr]">
         <FadeIn>
           <div id="certifications" className="h-full scroll-mt-24 rounded-xl border border-border bg-card p-5 shadow-sm sm:p-6">
@@ -59,7 +59,8 @@ export function CredentialsSection() {
                         {cert.code && <span className="ml-2 chip align-middle">{cert.code}</span>}
                       </p>
                       <p className="mt-0.5 text-sm text-muted-foreground">
-                        {cert.issuer} · {cert.date}
+                        {cert.issuer}
+                        {cert.date ? ` · ${cert.date}` : ''}
                       </p>
                       <div className="mt-2 flex flex-wrap gap-4">
                         <VerifyLink cert={cert} />
@@ -87,12 +88,32 @@ export function CredentialsSection() {
                   <SiCoursera className="mt-0.5 h-4 w-4 shrink-0 text-muted-foreground" aria-hidden="true" />
                   <div className="min-w-0 flex-1">
                     <span className="font-medium text-foreground">{course.title}</span>
-                    <span className="text-muted-foreground"> · {course.issuer}, {course.date}</span>
+                    <span className="text-muted-foreground">
+                      {' '}
+                      · {course.issuer}
+                      {course.date ? `, ${course.date}` : ''}
+                    </span>
                     {!isPlaceholderLink(course.verifyLink) && (
                       <span className="ml-2">
                         <VerifyLink cert={course} />
                       </span>
                     )}
+                  </div>
+                </li>
+              ))}
+            </ul>
+
+            <h4 className="mt-6 text-sm font-semibold uppercase tracking-wide text-muted-foreground">Publications</h4>
+            <ul className="mt-3 space-y-3">
+              {publications.map(pub => (
+                <li key={pub.id} className="flex items-start gap-3 text-sm">
+                  <BookOpen className="mt-0.5 h-4 w-4 shrink-0 text-muted-foreground" aria-hidden="true" />
+                  <div className="min-w-0 flex-1">
+                    <span className="font-medium text-foreground">{pub.title}</span>
+                    <span className="text-muted-foreground">
+                      {' '}
+                      · {pub.type} ({pub.publisher}), in <em>{pub.book}</em>
+                    </span>
                   </div>
                 </li>
               ))}

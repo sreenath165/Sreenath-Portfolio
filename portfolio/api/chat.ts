@@ -20,23 +20,14 @@ const PORTFOLIO_CONTEXT = `
 - Portfolio: https://sreenath-portfolio-ten.vercel.app/
 
 ## SUMMARY
-A software engineer specializing in Agentic AI, LLM-powered applications, and RAG pipelines. AWS & Azure certified with expertise in Python backend development and cloud-native deployments.
-
-## ABOUT
-I am a passionate Software Engineer specializing in Artificial Intelligence and Machine Learning, with a focus on building production-ready Agentic AI systems. My expertise lies in developing LLM-powered applications that solve real-world business problems. With hands-on experience across the full AI development lifecycle, I bring ideas from concept to deployment, ensuring scalability and reliability at every step.
-
-## CAREER OBJECTIVE
-To leverage my expertise in AI/ML and cloud technologies to build innovative solutions that drive business transformation. I aim to work on challenging projects that push the boundaries of what's possible with artificial intelligence while delivering measurable impact.
+AI Engineer with 1+ year of industry experience building production LLM, RAG and agentic AI systems in Python on AWS for a Fortune 500 telecom client. Built a RAG assistant that reached 100% Hit@5 while cutting LLM cost to ~1 call per question, and previously automated QRF-to-BOQ estimation with agentic AI, reducing manual effort by ~70%. Strong in hybrid retrieval, LLM evaluation and taking AI services from prototype to deployment alongside client teams. AWS and Azure certified.
 
 ## KEY STRENGTHS
-- Building production-ready Agentic AI systems
-- Designing scalable RAG pipelines and multi-agent architectures
-- Python-based backend development
-- Cloud-native deployments on AWS and Azure
-- Translating complex AI concepts into practical solutions
-- Strong communication and team collaboration
-- Problem-solving and analytical thinking
-- End-to-end solution delivery
+- Retrieval and LLM evaluation: hybrid BM25 + vector search with reranking (Hit@5 100%, MRR 0.90), eval harness used as a regression gate
+- LLM cost control: semantic caching, model routing, zero-cost no-answer guardrail (~1 LLM call per question)
+- Agents with safe fallbacks: Amazon Bedrock agent with a deterministic fallback, backed by 331 unit tests
+- Python data pipelines and backends (FastAPI, PostgreSQL, DynamoDB)
+- Taking AI services from prototype to deployment on AWS (Lambda, EKS with Helm, Secrets Manager), working directly with client teams
 
 ## PERSONAL
 Beyond coding, content creator running a YouTube channel for motovlogging adventures. Passionate motorcyclist who loves exploring new places.
@@ -45,132 +36,109 @@ Beyond coding, content creator running a YouTube channel for motovlogging advent
 
 ## TECHNICAL SKILLS
 
-### Programming & Software Engineering
-Python, JavaScript, TypeScript, Java, C++, SQL, HTML/CSS, Backend API Development, Object-Oriented Programming, Data Structures & Algorithms
-
-### Artificial Intelligence
-LLMs (Large Language Models), RAG (Retrieval Augmented Generation), Agentic AI Systems, Multi-Agent Architectures, LangChain, LangGraph, n8n, Flowise, Prompt Engineering
-
-### Backend & Frontend Development
-Flask, FastAPI, REST APIs, React, TypeScript, Android Studio, Figma
-
-### Frameworks & Libraries
-TensorFlow, Scikit-Learn, NumPy, Pandas, OpenPyXL
-
-### DevOps & Cloud
-AWS (Amazon Web Services), Azure, Docker, Kubernetes, Git, CI/CD Pipelines
-
-### Databases
-MongoDB, SQL, VectorDB (ChromaDB, FAISS), Cassandra
+- Languages: Python, SQL, TypeScript, JavaScript, Java
+- AI / LLM: LLMs, RAG, Agentic AI, Multi-Agent Systems, LangChain, LangGraph, Amazon Bedrock, OpenAI, Gemini, Prompt Engineering, Embeddings, Vector Search, LLM Evaluation
+- Backend & APIs: FastAPI, Flask, REST APIs, Microservices, Data Pipelines, Unit Testing
+- ML & Frontend: TensorFlow, Scikit-Learn, Pandas, NumPy, React, Streamlit
+- Cloud & DevOps: AWS (Bedrock, Lambda, S3, EKS), Azure, Docker, Kubernetes, Helm, Git, CI/CD
+- Databases: PostgreSQL, MongoDB, DynamoDB, ChromaDB, FAISS
 
 ---
 
 ## WORK EXPERIENCE
 
-### 1. Senior Associate — DES — App Dev
-Company: Sutherland Global Services Pvt. Ltd.
-Location: Hyderabad, Telangana, India
+### 1. Senior Associate, App Dev
+Company: Sutherland Global Services, Hyderabad
+Client: a Fortune 500 telecom client (the client is not named publicly)
 Period: November 2025 — Present
 Type: Full-time
-Technologies: Python, FastAPI, React, TypeScript, AWS Bedrock, MongoDB
 
-Responsibilities:
-- Worked in the development of an Agentic AI-powered proposal platform for IT service teams named Propello, reducing proposal creation time by ~60%.
-- Built and integrated an end-to-end RAG-based Q&A AI Agent and led backend/API integrations across the platform.
-
-Project A: Propello — AI Proposal Builder
-- Developed an Agentic AI-powered proposal platform for IT service teams
-- Automates the entire proposal creation workflow using RAG pipelines and LLM orchestration
-- Generates high-quality proposals from templates and historical data
-- Tools: Python, FastAPI, React, TypeScript, AWS Bedrock, MongoDB, LangChain
-- Key Achievement: Reduced proposal creation time by approximately 60%
-
-Project B: RAG-based Q&A Agent
-- Built end-to-end RAG-based Q&A AI Agent with context-aware responses
-- Retrieves relevant information from document stores and generates accurate answers
-- Tools: Python, LangChain, AWS Bedrock, Vector Database, FastAPI
-- Key Achievement: Enabled instant, accurate responses to complex proposal-related queries
+- Built a production RAG assistant (FastAPI, LangChain, ChromaDB, GPT-4.1) over a 4,600-chunk knowledge base with hybrid BM25 + vector search and reranking, reaching Hit@5 100% and MRR 0.90.
+- Cut LLM cost to ~1 call per question using semantic caching, model routing and a zero-cost no-answer guardrail.
+- Built an AI code-search engine (Tree-sitter, embeddings, hybrid ranking) that finds the right code to fix across 6,000+ GitLab repositories with at most one LLM call per query.
+- Designed a compatibility agent on Amazon Bedrock with a deterministic fallback that assessed 934 microservices with explainable results, backed by 331 unit tests.
+- Built Python data pipelines from GitLab, Confluence and Unleash into PostgreSQL and DynamoDB, cutting the slowest repository scans from ~3.4 hours to ~5 minutes.
+- Packaged AI services for AWS (Lambda, EKS with Helm, Secrets Manager) and worked directly with client teams to take them from prototype to deployment.
+- Built Propello, an agentic AI proposal platform (FastAPI, React, AWS Bedrock), reducing proposal creation time by ~60%.
 
 ### 2. AI/ML Engineer
-Company: Versalence Infocomm Pvt. Ltd.
-Location: Bengaluru, Karnataka, India
-Period: April 2025 — October 2025
+Company: Versalence Infocomm, Bengaluru
+Period: July 2025 — September 2025
 Type: Full-time
-Technologies: Python, Gemini LLM, Pandas, OpenPyXL, RAG, Android
 
-Responsibilities:
-- Built an industry-first Agentic AI system using custom RAG + LLM orchestration to automate QRF-to-BOQ generation, reducing manual effort by ~70%.
-- Delivered an AI-powered Android & iOS application with a native-language voice assistant for the Telangana Government.
-
-Project A: QRF-to-BOQ Automation System
-- Industry-first Agentic AI system for converting Quotation Request Forms to Bill of Quantities
-- Tools: Python, Gemini LLM, Pandas, OpenPyXL, RAG, Custom LLM Orchestration
-- Key Achievement: Reduced manual effort by approximately 70%
-- Client: Enterprise Clients
-
-Project B: Telangana Government Voice Assistant App
-- AI-powered Android & iOS app with native-language voice assistant
-- Enables citizens to interact with government services using voice commands in Telugu and regional languages
-- Tools: Android Studio, Firebase, Gemini LLM, Speech-to-Text, Text-to-Speech
-- Key Achievement: Enabled multilingual voice-based access to government services
-- Client: Telangana State Government
+- Built an agentic AI system (custom RAG + Gemini) that automates QRF-to-BOQ generation, reducing manual effort by ~70% and improving quantity accuracy by ~35%.
+- Built a Python document pipeline for PDF, Excel, JSON and image inputs with validation and logging (Pandas, OpenPyXL).
+- Delivered a Telugu voice-assistant app (Android & iOS) for the Telangana Government using Gemini, speech-to-text and text-to-speech.
 
 ---
 
-## PROJECTS (15 Total)
+## PROJECTS (18 Total)
 
 ### Featured Projects (full case studies on the site at /projects)
 
-1. Propello — AI Proposal Builder (Sutherland)
+1. Enterprise RAG Knowledge Assistant (Sutherland, Fortune 500 telecom client)
+   Cited answers from a 4,600-chunk troubleshooting knowledge base. Hybrid BM25 + vector search with reciprocal rank fusion, cross-encoder reranking, query rewriting, exact + semantic caching, model routing, no-answer guardrail, retrieval eval harness as a regression gate, streaming and multi-chat history.
+   Technologies: Python, FastAPI, LangChain, ChromaDB, GPT-4.1, Streamlit
+   Result: Hit@5 100%, MRR 0.90, ~1 LLM call per question
+
+2. AI Code-Search Engine (Sutherland, Fortune 500 telecom client)
+   Code-fix stage of an AI root-cause platform: finds the single best code location to fix from a plain-English prompt. Tree-sitter symbol indexing, definition embeddings, weighted rank fusion of keyword and semantic results, a code graph for dependency analysis, incremental indexing straight from GitLab, React + TypeScript UI.
+   Result: works across 6,000+ GitLab repositories with at most one LLM call per query
+
+3. Microservice Compatibility Agent (Sutherland, Fortune 500 telecom client)
+   Assesses base-image upgrades for containerised microservices. Deterministic rules as the source of truth with an optional Amazon Bedrock LLM path and automatic fallback; Python pipelines from GitLab, Confluence and Unleash into PostgreSQL and DynamoDB; packaged for AWS Lambda and EKS with Helm.
+   Result: 934 microservices assessed with explainable results, 331 unit tests; slowest repository scans cut from ~3.4 hours to ~5 minutes
+
+4. Propello — AI Proposal Builder (Sutherland)
    Agentic AI proposal platform for IT service teams: RAG over templates and past proposals, LLM orchestration, FastAPI + React product.
    Technologies: Python, FastAPI, React, MongoDB, Agentic AI, RAG, AWS Bedrock, LangChain
    Result: ~60% faster proposal creation
 
-2. QRF-to-BOQ Automation System (Versalence, enterprise clients)
-   Industry-first Agentic AI system converting Quotation Request Forms into Bills of Quantities with custom RAG + Gemini LLM orchestration, Pandas and OpenPyXL.
-   Result: ~70% less manual effort
+5. QRF-to-BOQ Automation System (Versalence, enterprise clients)
+   Agentic AI system converting Quotation Request Forms into Bills of Quantities with custom RAG + Gemini, Pandas and OpenPyXL.
+   Result: ~70% less manual effort, ~35% better quantity accuracy
 
-3. ProdSync — Deployment Orchestration
+6. ProdSync — Deployment Orchestration
    Deployment orchestration platform with natural-language deployments, JIRA integration, real-time monitoring and intelligent rollback.
    Technologies: Python, FastAPI, React, TypeScript, AWS Bedrock, Tailwind CSS
 
-4. AI-Powered FAQ Assistant (RAG) — GPT-3.5 with LangChain & FAISS for context-aware FAQ answers with conversation memory (Streamlit interface)
+7. AI-Powered FAQ Assistant (RAG) — GPT-3.5 with LangChain & FAISS for context-aware FAQ answers with conversation memory (Streamlit interface)
    GitHub: https://github.com/sreenath165/AI-Powered-FAQ-Assistant-with-Context-Aware-Memory
 
 ### Other Projects
 
-5. Customer Support Ticket Analyzer — Agentic AI for intelligent classification/routing using multi-agent architecture
+8. Customer Support Ticket Analyzer — Agentic AI for intelligent classification/routing using multi-agent architecture
    GitHub: https://github.com/sreenath165/Customer-Support-Ticket-Analyzer-And-Router
 
-6. Smart Weed Detection Robot — Mobile-controlled robot using YOLOv5 and CNN for weed detection and targeted herbicide spraying with Android app integration (Python, YOLOv5, CNN, Android, Bluetooth, TensorFlow)
+9. Smart Weed Detection Robot — Mobile-controlled robot using YOLOv5 and CNN for weed detection and targeted herbicide spraying with Android app integration (Python, YOLOv5, CNN, Android, Bluetooth, TensorFlow)
 
-7. Weed Detection & Plucking Robot (Hybrid CNN) — Autonomous robot with Hybrid CNN
+10. Weed Detection & Plucking Robot (Hybrid CNN) — Autonomous robot with Hybrid CNN
    GitHub: https://github.com/sreenath165/Weed-Detection-And-Plucking-Robot-Using-Hybrid-CNN
 
-8. Fertilizer Prediction using ML — ML model for optimal fertilizer recommendations
+11. Fertilizer Prediction using ML — ML model for optimal fertilizer recommendations
    GitHub: https://github.com/sreenath165/Fertilizer-Prediction-using-ML
 
-9. Post-Quantum Lattice-Based RSA — Lightweight post-quantum cryptographic implementation
+12. Post-Quantum Lattice-Based RSA — Lightweight post-quantum cryptographic implementation
    GitHub: https://github.com/sreenath165/A-Lightweight-Post-Quantum-Lattice-Based-RSA-for-Secure-Communications
 
 ### More Projects (college work and Unity games)
 
-10. E-Commerce Sales & Inventory Management — Full-stack platform with analytics dashboard
+13. E-Commerce Sales & Inventory Management — Full-stack platform with analytics dashboard
     GitHub: https://github.com/sreenath165/E-Commerce-Sales-and-Inventory-Management
 
-11. Blockchain Hospital Record Management — Blockchain-based tamper-proof medical data storage
+14. Blockchain Hospital Record Management — Blockchain-based tamper-proof medical data storage
     GitHub: https://github.com/sreenath165/Blockchain-based-Hospital-Record-management
 
-12. Freelance Platform — Web-based freelance marketplace
+15. Freelance Platform — Web-based freelance marketplace
     GitHub: https://github.com/sreenath165/Freelance-Platform
 
-13. 2D Bee Run Game — Unity endless runner game
+16. 2D Bee Run Game — Unity endless runner game
     GitHub: https://github.com/sreenath165/2D-Bee-run-game-using-Unity
 
-14. 3D Ball Game — Unity physics-based 3D game
+17. 3D Ball Game — Unity physics-based 3D game
     GitHub: https://github.com/sreenath165/3D-Ball-game-using-Unity
 
-15. Immersive 3D Environment — Unity realistic 3D environment
+18. Immersive 3D Environment — Unity realistic 3D environment
     GitHub: https://github.com/sreenath165/Immersive-Realistic-3D-Environment-using-Unity
 
 ---
@@ -182,15 +150,23 @@ Project B: Telangana Government Voice Assistant App
 
 2. AWS Generative AI and AI Agents with Amazon Bedrock — Coursera, 2024
 
-3. AI Agents and Agentic AI with Python — Coursera, 2024
+3. AI Agents and Agentic AI with Python & Generative AI — Coursera, 2024
 
-4. RAG by Deep Learning.AI — Coursera, 2024
+4. RAG by DeepLearning.AI — Coursera, 2024
 
-5. Microsoft Certified: Azure Administrator Associate (AZ-104) — Microsoft, October 2024
+5. AWS Generative AI Applications — Coursera
+
+6. Microsoft Certified: Azure Administrator Associate (AZ-104) — Microsoft, October 2024
    Verification: https://learn.microsoft.com/en-us/users/yarradoddisaisreenathreddy-4880/credentials/572c716e8633f085
 
-6. Microsoft Certified: Azure AI Fundamentals (AI-900) — Microsoft, September 2024
+7. Microsoft Certified: Azure AI Fundamentals (AI-900) — Microsoft, September 2024
    Verification: https://learn.microsoft.com/en-us/users/yarradoddisaisreenathreddy-4880/credentials/94e29beb87903a3f
+
+---
+
+## PUBLICATIONS
+
+- Book chapter (Wiley): "Securing Secrets: Exploring Diverse Encryption and Decryption Through Cryptography with Deep Dive to AES", in "Protecting and Mitigating Against Advanced Threats: Deploying AI and ML"
 
 ---
 
@@ -218,7 +194,7 @@ Project B: Telangana Government Voice Assistant App
 
 Sai Sreenath is primarily targeting AI Engineer and Forward Deployed Engineer roles. Based on the above profile, he is an excellent fit for:
 - AI Engineer / AI/ML Engineer roles (Agentic AI, RAG, LLM systems)
-- Forward Deployed Engineer roles (taking AI systems from prototype to deployment with the teams and clients who use them — e.g. the QRF-to-BOQ system for enterprise clients and the voice-assistant app delivered for the Telangana Government)
+- Forward Deployed Engineer roles (taking AI systems from prototype to deployment with the teams and clients who use them — e.g. AI services delivered with a Fortune 500 telecom client's teams, the QRF-to-BOQ system for enterprise clients, and the voice-assistant app delivered for the Telangana Government)
 - Python Backend Developer roles (FastAPI, Flask, REST APIs)
 - Full-Stack Developer roles (React + Python backend)
 - Cloud Engineer / DevOps roles (AWS, Azure, Docker, Kubernetes)

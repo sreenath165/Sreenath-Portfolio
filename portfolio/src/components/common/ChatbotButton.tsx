@@ -1,3 +1,4 @@
+import { useLocation } from 'react-router-dom';
 import { useState, useEffect, useRef, useCallback } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { MessageCircle, X, Send, Loader2, Bot, User, Trash2 } from 'lucide-react';
@@ -90,15 +91,29 @@ export function ChatbotButton() {
     return () => clearInterval(interval);
   }, []);
 
-  // Hide the teaser label while the footer is on screen so it never covers footer text.
+  // Hide the teaser label while the footer or the hero proof strip is on screen,
+  // so it never covers their text. Elements opt in with data-hide-chat-teaser.
   const [footerVisible, setFooterVisible] = useState(false);
+  const { pathname } = useLocation();
   useEffect(() => {
-    const footer = document.getElementById('site-footer');
-    if (!footer || typeof IntersectionObserver === 'undefined') return;
-    const observer = new IntersectionObserver(([entry]) => setFooterVisible(entry.isIntersecting));
-    observer.observe(footer);
-    return () => observer.disconnect();
-  }, []);
+    const check = () => {
+      const vh = window.innerHeight;
+      const covered = Array.from(document.querySelectorAll('[data-hide-chat-teaser]')).some(el => {
+        const r = el.getBoundingClientRect();
+        return r.top < vh && r.bottom > 0;
+      });
+      setFooterVisible(covered);
+    };
+    check();
+    const t = setTimeout(check, 500); // after lazy route content mounts
+    window.addEventListener('scroll', check, { passive: true });
+    window.addEventListener('resize', check);
+    return () => {
+      clearTimeout(t);
+      window.removeEventListener('scroll', check);
+      window.removeEventListener('resize', check);
+    };
+  }, [pathname]);
 
   // Scroll to bottom when new messages arrive
   useEffect(() => {

@@ -31,24 +31,24 @@ export const profile = {
   instagram: 'https://www.instagram.com/sai._.sreenathh/',
 
   hero: {
-    subtitle: 'AI Engineer building and deploying production Agentic AI and LLM applications.',
+    subtitle: 'AI Engineer building production LLM, RAG and agentic AI systems in Python on AWS.',
     summary:
-      'I build RAG pipelines and multi-agent systems with Python, FastAPI and React, and take them from prototype to deployment with the teams who use them. At Sutherland I helped cut proposal creation time by about 60%. AWS and Azure certified.',
+      'For a Fortune 500 telecom client I built a RAG assistant that reaches 100% Hit@5 at about one LLM call per question, and an AI code-search engine that works across 6,000+ repositories. I take AI services from prototype to deployment with the client teams who use them. AWS and Azure certified.',
     badge: 'Open to full-time AI Engineer & Forward Deployed Engineer roles',
   },
 
   // Used in <meta> and the footer
   summary:
-    'AI Engineer building production Agentic AI, LLM and RAG applications with Python, FastAPI, React and AWS. AWS and Azure certified.',
+    'AI Engineer with 1+ year of industry experience building production LLM, RAG and agentic AI systems in Python on AWS. AWS and Azure certified.',
 
   about: {
     summary:
-      'I am an AI engineer focused on Agentic AI and LLM-powered applications. I take ideas from prototype to deployment: RAG pipelines, multi-agent workflows, Python backends and cloud-native releases on AWS and Azure. At Sutherland I work on Propello, an AI proposal platform for IT service teams. Earlier, at Versalence, I built an industry-first system that automates QRF-to-BOQ generation and delivered a voice-assistant app for the Telangana Government. I am looking for a full-time AI Engineer or Forward Deployed Engineer role where I can ship AI products that solve real business problems.',
+      'I am an AI engineer with 1+ year of industry experience building production LLM, RAG and agentic AI systems in Python on AWS. At Sutherland I work for a Fortune 500 telecom client: a RAG assistant over a 4,600-chunk knowledge base, an AI code-search engine across 6,000+ GitLab repositories, a Bedrock compatibility agent that assessed 934 microservices, and the data pipelines behind them. I also built Propello, an agentic AI proposal platform. Earlier, at Versalence, I automated QRF-to-BOQ estimation with agentic AI and delivered a Telugu voice-assistant app for the Telangana Government. I am looking for a full-time AI Engineer or Forward Deployed Engineer role where I can ship AI products that solve real business problems.',
     strengths: [
-      { title: 'Production Agentic AI', proof: 'Propello (Sutherland) and the QRF-to-BOQ system (Versalence)' },
-      { title: 'RAG pipelines', proof: 'RAG Q&A agent on AWS Bedrock; FAISS-based FAQ assistant' },
-      { title: 'Python backends & APIs', proof: 'FastAPI services and backend/API integrations across Propello' },
-      { title: 'Delivery with clients', proof: 'Shipped an Android & iOS voice assistant for the Telangana Government' },
+      { title: 'Retrieval & LLM evaluation', proof: 'Hybrid BM25 + vector search with reranking: Hit@5 100%, MRR 0.90' },
+      { title: 'LLM cost control', proof: 'Semantic caching and model routing: ~1 LLM call per question' },
+      { title: 'Agents with safe fallbacks', proof: 'Bedrock agent with a deterministic fallback, 934 services, 331 tests' },
+      { title: 'Prototype to deployment', proof: 'AWS Lambda, EKS + Helm releases, worked directly with client teams' },
     ],
     beyondCode:
       'Outside work I ride motorcycles and run a motovlogging channel on YouTube — it is how I unwind and explore new places.',
@@ -56,48 +56,48 @@ export const profile = {
 };
 
 export const proofStats = [
-  { value: '~60%', label: 'faster proposal creation', context: 'Propello · Sutherland' },
+  { value: '100%', label: 'Hit@5 retrieval accuracy', context: 'RAG assistant · MRR 0.90' },
+  { value: '6,000+', label: 'repositories searched', context: 'AI code-search engine' },
   { value: '~70%', label: 'less manual effort', context: 'QRF-to-BOQ · Versalence' },
-  { value: '6', label: 'certifications & courses', context: 'AWS · Azure · Coursera' },
 ];
 
 // ─── Skills ──────────────────────────────────────────────────────────
 export const coreSkills = [
-  { name: 'Python', proof: 'Propello, QRF-to-BOQ' },
-  { name: 'Agentic AI', proof: 'Propello, QRF-to-BOQ' },
-  { name: 'RAG', proof: 'Bedrock Q&A agent, FAQ assistant' },
-  { name: 'LLMs', proof: 'AWS Bedrock, Gemini, GPT-3.5' },
-  { name: 'LangChain', proof: 'Propello, FAQ assistant' },
-  { name: 'FastAPI', proof: 'Propello, ProdSync' },
-  { name: 'AWS', proof: 'Bedrock · Cloud Practitioner' },
-  { name: 'React', proof: 'Propello, ProdSync' },
+  { name: 'Python', proof: 'RAG assistant, code search, data pipelines' },
+  { name: 'RAG', proof: 'Hybrid search + reranking, Hit@5 100%' },
+  { name: 'Agentic AI', proof: 'Bedrock compatibility agent, Propello, QRF-to-BOQ' },
+  { name: 'LLM evaluation', proof: 'Hit@5 / MRR regression gate' },
+  { name: 'LangChain', proof: 'RAG assistant, FAQ assistant' },
+  { name: 'FastAPI', proof: 'RAG assistant, Propello' },
+  { name: 'Amazon Bedrock', proof: 'Compatibility agent, Propello' },
+  { name: 'AWS', proof: 'Lambda, S3, EKS · Cloud Practitioner' },
 ];
 
 export const skillGroups = [
   {
     title: 'AI & LLM',
-    core: ['LLMs', 'RAG', 'Agentic AI systems', 'Multi-agent architectures', 'LangChain', 'Prompt engineering'],
-    also: ['LangGraph', 'n8n', 'Flowise', 'TensorFlow', 'Scikit-Learn'],
+    core: ['LLMs', 'RAG', 'Agentic AI', 'Multi-agent systems', 'LangChain', 'LangGraph', 'Amazon Bedrock', 'LLM evaluation'],
+    also: ['OpenAI', 'Gemini', 'Prompt engineering', 'Embeddings', 'Vector search', 'Reranking', 'Semantic caching'],
   },
   {
-    title: 'Backend',
-    core: ['Python', 'FastAPI', 'REST APIs'],
-    also: ['Flask', 'Java', 'C++', 'Object-oriented programming', 'Data structures & algorithms'],
+    title: 'Backend & APIs',
+    core: ['Python', 'FastAPI', 'REST APIs', 'Data pipelines'],
+    also: ['Flask', 'Microservices', 'Unit testing', 'SQL', 'Java'],
   },
   {
-    title: 'Frontend',
-    core: ['React', 'TypeScript'],
-    also: ['JavaScript', 'HTML/CSS', 'Tailwind CSS', 'Android Studio', 'Figma'],
+    title: 'ML & Frontend',
+    core: ['React', 'TypeScript', 'Streamlit'],
+    also: ['TensorFlow', 'Scikit-Learn', 'Pandas', 'NumPy', 'JavaScript', 'Tailwind CSS'],
   },
   {
     title: 'Cloud & DevOps',
-    core: ['AWS (incl. Bedrock)', 'Azure'],
-    also: ['Docker', 'Kubernetes', 'Git', 'CI/CD pipelines'],
+    core: ['AWS (Bedrock, Lambda, S3, EKS)', 'Azure', 'Docker', 'Kubernetes'],
+    also: ['Helm', 'Secrets Manager', 'Git', 'CI/CD'],
   },
   {
-    title: 'Data',
-    core: ['SQL', 'MongoDB', 'Vector databases'],
-    also: ['Pandas', 'NumPy', 'OpenPyXL', 'Cassandra'],
+    title: 'Databases',
+    core: ['PostgreSQL', 'DynamoDB', 'MongoDB'],
+    also: ['ChromaDB', 'FAISS'],
   },
 ];
 
@@ -117,34 +117,68 @@ export const experience = [
     location: 'Hyderabad, India',
     period: 'Nov 2025 – Present',
     type: 'Full-time',
+    client: 'Fortune 500 telecom client',
     bullets: [
       {
-        text: 'Built Propello, an Agentic AI proposal platform for IT service teams, with Python, FastAPI, React and MongoDB — reducing proposal creation time by ~60%.',
+        text: 'Built a production RAG assistant (FastAPI, LangChain, ChromaDB, GPT-4.1) over a 4,600-chunk knowledge base with hybrid BM25 + vector search and reranking, reaching Hit@5 100% and MRR 0.90.',
+        highlight: 'Hit@5 100%',
+      },
+      {
+        text: 'Cut LLM cost to ~1 call per question using semantic caching, model routing and a zero-cost no-answer guardrail.',
+        highlight: '~1 call per question',
+      },
+      {
+        text: 'Built an AI code-search engine (Tree-sitter, embeddings, hybrid ranking) that finds the right code to fix across 6,000+ GitLab repositories with at most one LLM call per query.',
+        highlight: '6,000+ GitLab repositories',
+      },
+      {
+        text: 'Designed a compatibility agent on Amazon Bedrock with a deterministic fallback that assessed 934 microservices with explainable results, backed by 331 unit tests.',
+        highlight: '934 microservices',
+      },
+      {
+        text: 'Built Python data pipelines from GitLab, Confluence and Unleash into PostgreSQL and DynamoDB, cutting the slowest repository scans from ~3.4 hours to ~5 minutes.',
+        highlight: '~3.4 hours to ~5 minutes',
+      },
+      {
+        text: 'Packaged AI services for AWS (Lambda, EKS with Helm, Secrets Manager) and worked directly with client teams to take them from prototype to deployment.',
+      },
+      {
+        text: 'Built Propello, an agentic AI proposal platform (FastAPI, React, AWS Bedrock), reducing proposal creation time by ~60%.',
         highlight: '~60%',
       },
-      {
-        text: 'Developed an end-to-end RAG-based Q&A agent on AWS Bedrock and LangChain that answers complex proposal questions from the document store.',
-      },
-      {
-        text: 'Led backend and API integrations across the platform, connecting the AI services to the product.',
-      },
     ] as ExperienceBullet[],
-    technologies: ['Python', 'FastAPI', 'React', 'TypeScript', 'AWS Bedrock', 'MongoDB'],
+    technologies: ['Python', 'FastAPI', 'LangChain', 'Amazon Bedrock', 'ChromaDB', 'PostgreSQL', 'DynamoDB', 'AWS Lambda', 'EKS', 'Helm'],
     projects: [
+      {
+        name: 'Enterprise RAG Knowledge Assistant',
+        description:
+          'Cited answers from a 4,600-chunk troubleshooting knowledge base. Hybrid BM25 + vector search fused with reciprocal rank fusion, cross-encoder reranking, semantic caching, model routing and a retrieval eval harness used as a regression gate.',
+        tools: ['Python', 'FastAPI', 'LangChain', 'ChromaDB', 'GPT-4.1', 'Streamlit'],
+        keyAchievement: 'Hit@5 100%, MRR 0.90, ~1 LLM call per question',
+        client: 'Fortune 500 telecom client',
+      },
+      {
+        name: 'AI Code-Search Engine',
+        description:
+          'Finds the single best code location to fix from a plain-English prompt. Keyword search and Tree-sitter symbol indexing combined with embeddings through weighted rank fusion, a code graph for dependency analysis, and incremental indexing straight from GitLab.',
+        tools: ['Python', 'Tree-sitter', 'Embeddings', 'Hybrid ranking', 'React', 'TypeScript'],
+        keyAchievement: 'Searches 6,000+ GitLab repositories with at most one LLM call per query',
+        client: 'Fortune 500 telecom client',
+      },
+      {
+        name: 'Microservice Compatibility Agent',
+        description:
+          'Assesses base-image upgrades across the client\'s microservices. Deterministic rules are the source of truth, with an optional Amazon Bedrock LLM path and automatic fallback, giving explainable, graded verdicts for each service.',
+        tools: ['Python', 'Amazon Bedrock', 'PostgreSQL', 'AWS Lambda', 'Unit testing'],
+        keyAchievement: '934 microservices assessed, backed by 331 unit tests',
+        client: 'Fortune 500 telecom client',
+      },
       {
         name: 'Propello — AI Proposal Builder',
         description:
-          'Agentic AI-powered proposal platform for IT service teams that automates the proposal creation workflow. Uses RAG pipelines and LLM orchestration to generate proposals from templates and historical data.',
+          'Agentic AI proposal platform for IT service teams that automates the proposal creation workflow. Uses RAG pipelines and LLM orchestration to generate proposals from templates and historical data.',
         tools: ['Python', 'FastAPI', 'React', 'TypeScript', 'AWS Bedrock', 'MongoDB', 'LangChain'],
         keyAchievement: 'Reduced proposal creation time by approximately 60%',
-        client: 'Internal Product Development',
-      },
-      {
-        name: 'RAG-based Q&A Agent',
-        description:
-          'End-to-end RAG-based Q&A agent with context-aware responses for Propello. Retrieves relevant information from document stores and generates accurate answers with an LLM.',
-        tools: ['Python', 'LangChain', 'AWS Bedrock', 'Vector Database', 'FastAPI'],
-        keyAchievement: 'Instant, accurate answers to complex proposal-related queries',
         client: 'Internal Product Development',
       },
     ],
@@ -155,15 +189,19 @@ export const experience = [
     officialTitle: 'AI/ML Engineer',
     company: 'Versalence Infocomm Pvt. Ltd.',
     location: 'Bengaluru, India',
-    period: 'Apr 2025 – Oct 2025',
+    period: 'Jul 2025 – Sep 2025',
     type: 'Full-time',
+    client: 'Enterprise clients · Telangana Government',
     bullets: [
       {
-        text: 'Automated QRF-to-BOQ generation with an industry-first Agentic AI system (custom RAG + LLM orchestration with Gemini, Pandas and OpenPyXL), cutting manual effort by ~70% for enterprise clients.',
+        text: 'Built an agentic AI system (custom RAG + Gemini) that automates QRF-to-BOQ generation, reducing manual effort by ~70% and improving quantity accuracy by ~35%.',
         highlight: '~70%',
       },
       {
-        text: 'Delivered an Android & iOS app with a native-language (Telugu) voice assistant for the Telangana Government, using Gemini, speech-to-text and text-to-speech.',
+        text: 'Built a Python document pipeline for PDF, Excel, JSON and image inputs with validation and logging (Pandas, OpenPyXL).',
+      },
+      {
+        text: 'Delivered a Telugu voice-assistant app (Android & iOS) for the Telangana Government using Gemini, speech-to-text and text-to-speech.',
       },
     ] as ExperienceBullet[],
     technologies: ['Python', 'Gemini LLM', 'RAG', 'Pandas', 'OpenPyXL', 'Android'],
@@ -229,6 +267,117 @@ export interface Project {
 }
 
 export const projects: Project[] = [
+  {
+    id: 16,
+    slug: 'enterprise-rag-assistant',
+    title: 'Enterprise RAG Knowledge Assistant',
+    description:
+      'Production RAG assistant over a 4,600-chunk troubleshooting knowledge base: hybrid BM25 + vector search, reranking, semantic caching and model routing.',
+    technologies: ['Python', 'FastAPI', 'LangChain', 'ChromaDB', 'GPT-4.1', 'Streamlit'],
+    features: ['Hybrid retrieval + reranking', 'Semantic cache & model routing', 'Eval harness as a regression gate'],
+    categories: ['AI'],
+    tier: 'featured',
+    resultLine: 'Hit@5 100% · MRR 0.90 · ~1 LLM call per question',
+    caseStudy: {
+      summary: 'Cited answers in seconds from a large troubleshooting knowledge base, with tight control over LLM cost.',
+      context: 'Sutherland · Fortune 500 telecom client',
+      problem:
+        'Engineers needed fast, cited answers from a production troubleshooting knowledge base (errors, RCAs, process flows) without spending an LLM call on every lookup.',
+      built: [
+        'Header-aware chunking with hash-based incremental ingestion, extended to PDF, DOCX, XLSX, CSV, Markdown and images.',
+        'Hybrid BM25 + vector search fused with reciprocal rank fusion, then cross-encoder reranking, query rewriting for follow-ups and acronym expansion.',
+        'Cost controls: an exact answer cache, a semantic cache, routing simple questions to a cheaper model, and a no-answer guardrail that costs nothing.',
+        'A retrieval eval harness (Hit@5, MRR) used as a regression gate, plus streaming, multi-chat history, feedback and an analytics view of cache hits and knowledge gaps.',
+      ],
+      architecture: [
+        { label: 'Engineer', detail: 'Streamlit chat UI' },
+        { label: 'API', detail: 'Python · FastAPI' },
+        { label: 'Cache & routing', detail: 'Semantic cache · model router' },
+        { label: 'Hybrid retrieval', detail: 'BM25 + vectors · reranker' },
+        { label: 'LLM', detail: 'GPT-4.1 · cited answer' },
+      ],
+      stores: [
+        { label: 'ChromaDB', detail: '4,600-chunk knowledge base' },
+        { label: 'Eval set', detail: 'Hit@5 / MRR regression gate' },
+      ],
+      resultMetric: 'Hit@5 100%',
+      result: 'and MRR 0.90 on the retrieval eval, at about one LLM call per question.',
+    },
+  },
+  {
+    id: 17,
+    slug: 'ai-code-search',
+    title: 'AI Code-Search Engine',
+    description:
+      'Finds the right code to fix across 6,000+ GitLab repositories from a plain-English prompt, using Tree-sitter indexing, embeddings and hybrid ranking.',
+    technologies: ['Python', 'Tree-sitter', 'Embeddings', 'Hybrid ranking', 'React', 'TypeScript'],
+    features: ['Keyword + semantic fusion', 'Code graph for dependency analysis', 'Incremental GitLab indexing'],
+    categories: ['AI', 'Full-Stack'],
+    tier: 'featured',
+    resultLine: '6,000+ repositories · at most 1 LLM call per query',
+    caseStudy: {
+      summary: 'The code-fix stage of an AI root-cause platform: return the single best code location, with an explanation.',
+      context: 'Sutherland · Fortune 500 telecom client',
+      problem:
+        'After an AI root-cause analysis, engineers still had to find the code to change across thousands of repositories. Plain keyword search returned long lists, and the tool had to run on a locked-down Windows machine.',
+      built: [
+        'Tree-sitter indexing across Python, Java, JS/TS, Go and C/C++ into a symbol database, plus embeddings of every definition.',
+        'Weighted rank fusion of keyword and semantic results, with exact-filename boosts, so precise hits are not buried by broad semantic matches.',
+        'A code graph of calls, imports and containment for upstream and downstream dependency analysis.',
+        'Incremental indexing with content hashing and a resumable shallow-clone pipeline straight from GitLab, and a React + TypeScript UI with live indexing progress.',
+      ],
+      architecture: [
+        { label: 'Prompt', detail: 'Plain-English issue' },
+        { label: 'Keyword search', detail: 'Code index' },
+        { label: 'Semantic search', detail: 'Definition embeddings' },
+        { label: 'Rank fusion', detail: 'Weighted RRF + symbols' },
+        { label: 'LLM reasoning', detail: 'At most 1 call per query' },
+      ],
+      stores: [
+        { label: 'Symbol DB', detail: 'Tree-sitter definitions' },
+        { label: 'Code graph', detail: 'Calls · imports · contains' },
+      ],
+      resultMetric: '6,000+',
+      result: 'GitLab repositories searchable, with at most one LLM call per query.',
+    },
+  },
+  {
+    id: 18,
+    slug: 'compatibility-agent',
+    title: 'Microservice Compatibility Agent',
+    description:
+      'Amazon Bedrock agent with a deterministic fallback that assessed base-image upgrades for 934 microservices with explainable results.',
+    technologies: ['Python', 'Amazon Bedrock', 'AWS Lambda', 'PostgreSQL', 'DynamoDB', 'Unit testing'],
+    features: ['LLM path with deterministic fallback', 'Graded, explainable verdicts', 'GitLab / Confluence / Unleash pipelines'],
+    categories: ['AI', 'Cloud'],
+    tier: 'featured',
+    resultLine: '934 microservices assessed · 331 unit tests',
+    caseStudy: {
+      summary: 'Decides which microservices can move to a new base image, and explains why for each one.',
+      context: 'Sutherland · Fortune 500 telecom client',
+      problem:
+        'A base-image upgrade programme had to know, for every containerised microservice, whether its Java or Node.js runtime would still work, and the answer had to be explainable to the teams that own each service.',
+      built: [
+        'Python data pipelines that pull service inventory, release notes and deployment state from GitLab, Confluence and Unleash into PostgreSQL and DynamoDB; the slowest repository scans went from ~3.4 hours to ~5 minutes.',
+        'A compatibility engine where deterministic rules are the source of truth, with an optional Amazon Bedrock LLM path and automatic fallback.',
+        'Graded verdicts with UI-ready reasons for each service, backed by 331 unit tests.',
+        'Packaging for AWS (Lambda, EKS with Helm, Secrets Manager), delivered with the client teams from prototype to deployment.',
+      ],
+      architecture: [
+        { label: 'Sources', detail: 'GitLab · Confluence · Unleash' },
+        { label: 'Ingestion', detail: 'Python pipelines' },
+        { label: 'Rules engine', detail: 'Deterministic verdicts' },
+        { label: 'LLM path', detail: 'Amazon Bedrock · fallback' },
+        { label: 'Dashboard', detail: 'Explainable results' },
+      ],
+      stores: [
+        { label: 'PostgreSQL', detail: 'Service inventory' },
+        { label: 'DynamoDB', detail: 'Release notes' },
+      ],
+      resultMetric: '934',
+      result: 'microservices assessed with explainable results, backed by 331 unit tests.',
+    },
+  },
   {
     id: 1,
     slug: 'propello',
@@ -522,7 +671,7 @@ export interface Certification {
   title: string;
   issuer: 'Amazon Web Services' | 'Microsoft' | 'Coursera';
   code?: string;
-  date: string;
+  date?: string;
   description: string;
   image?: string;
   verifyLink: string;
@@ -573,8 +722,16 @@ export const certifications: Certification[] = [
     kind: 'course',
   },
   {
+    id: 7,
+    title: 'AWS Generative AI Applications',
+    issuer: 'Coursera',
+    description: 'Building generative AI applications on AWS.',
+    verifyLink: '[ADD VERIFY LINK]',
+    kind: 'course',
+  },
+  {
     id: 3,
-    title: 'AI Agents and Agentic AI with Python',
+    title: 'AI Agents and Agentic AI with Python & Generative AI',
     issuer: 'Coursera',
     date: '2024',
     description: 'Autonomous, goal-driven agents using LLMs, tools, memory and multi-step reasoning.',
@@ -591,6 +748,18 @@ export const certifications: Certification[] = [
     image: '/images/certifications/rag.jpg',
     verifyLink: '[ADD VERIFY LINK]',
     kind: 'course',
+  },
+];
+
+// ─── Publications ────────────────────────────────────────────────────
+export const publications = [
+  {
+    id: 1,
+    type: 'Book chapter',
+    publisher: 'Wiley',
+    title:
+      'Securing Secrets: Exploring Diverse Encryption and Decryption Through Cryptography with Deep Dive to AES',
+    book: 'Protecting and Mitigating Against Advanced Threats: Deploying AI and ML',
   },
 ];
 

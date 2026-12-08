@@ -14,7 +14,7 @@ export function Footer() {
 
   return (
     // Extra bottom padding on small screens keeps text clear of the floating chat button.
-    <footer id="site-footer" className="border-t border-border/70 bg-muted/40">
+    <footer id="site-footer" data-hide-chat-teaser className="border-t border-border/70 bg-muted/40">
       <div className="container-custom flex flex-col gap-6 pb-28 pt-10 md:flex-row md:items-center md:justify-between md:pb-10">
         <div>
           <Link to="/" className="font-display text-base font-semibold text-foreground">
